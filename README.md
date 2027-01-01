@@ -207,7 +207,7 @@ Provides raw access to dlib's `chinese_whispers` function.
 The client needs to build and provide edges. Edges are provided
 as a numeric array. Each element of this array should also be a numeric array with 2 elements of long type.
 
-Returned value is also a numeric array, containing obtained labels.
+The returned value is also a numeric array, containing obtained labels.
 
 ```php
 <?php
@@ -223,4 +223,3 @@ $labels = dlib_chinese_whispers($edges);
 - [x] 3. Deep Face Recognition
 - [x] 4. Deep Learning Face Detection
 - [x] 5. Raw chinese_whispers
-
